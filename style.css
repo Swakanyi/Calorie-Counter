@@ -1,0 +1,110 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.dateclass{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.date{
+    text-align: center;
+    color: rgb(60, 60, 60);
+    font-size: 18px;
+}
+.date span{
+    display: block;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 5px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    margin: auto;
+}
+.date.active span{
+    background-color: rgb(246, 159, 53);
+    color: aliceblue;
+}
+.budget{
+    border-radius: 12px;
+    padding: 15px;
+    background-color: rgb(245, 249, 252);
+    text-align: center;
+    margin-bottom: 20px;
+}
+.budget h2{
+    margin: 0;
+}
+.food-section{
+    margin: 0;
+    font-size: 15px;
+}
+.food-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #f8f8f8;
+    margin: 10px 0;
+
+}
+.food-info {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.food-info img {
+    margin-right: 10px;
+}
+.meal-list {
+  margin: 5px 0 0 10px;
+  padding: 0;
+  list-style-type: none;
+}
+
+.meal-list li {
+  margin: 2px 0;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 200px;
+}
+
+
+.log-btn {
+    background-color: rgb(246, 159, 53);
+    color: #fff;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 70px;
+    }
+
+.reset-btn{
+    display: block;
+    margin: 20px auto; 
+    background: rgb(246, 159, 53);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+
+    }    
+

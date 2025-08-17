@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Calorie Counter</h1>
+
+        <div class="dateclass">
+            <div class="date">
+                <div>Mon</div><span>11</span>
+            </div>
+            <div class="date">
+                <div>Tue</div><span>12</span>
+            </div>
+            <div class="date">
+                <div>Wed</div><span>13</span>
+            </div>
+            <div class="date active">
+                <div>Thur</div><span>14</span>
+            </div>
+            <div class="date">
+                <div>Frid</div><span>15</span>
+            </div>
+            <div class="date">
+                <div>Sat</div><span>16</span>
+            </div>
+            <div class="date">
+                <div>Sun</div><span>17</span>
+            </div>
+
+        </div>
+
+        <!-- my goal -->
+        <div class="budget">
+            <h2>Calorie Goal</h2>
+            <div class="goal">
+                <h3>Food Intake <span> <strong>0.0 cal</strong></span></h3>
+
+            </div>
+        </div>
+
+        <!-- food section -->
+        <div class="food-section">
+            <h2>Food Intake</h2>
+            <div class="food-item">
+                <div class="food-info">
+                    <img width="50" height="50"
+                        src="https://img.icons8.com/external-flaticons-flat-flat-icons/64/external-breakfast-hospitality-services-flaticons-flat-flat-icons-2.png"
+                        alt="external-breakfast-hospitality-services-flaticons-flat-flat-icons-2" />
+                    <div>
+                        <strong>Breakfast</strong>
+                        <br><small class="meal-total">0 cal</small>
+                        <ul class="meal-list"></ul>
+                        <!-- food list -->
+                    </div>
+                    <div class="btn1">
+                        <button class="log-btn">+ Log</button>
+                    </div>
+                    
+                </div>
+            </div>
+
+
+            <div class="food-item">
+                <div class="food-info">
+                    <img width="48" height="48"
+                        src="https://img.icons8.com/external-frizty-kerismaker/48/external-Lunch-productivity-frizty-kerismaker.png"
+                        alt="external-Lunch-productivity-frizty-kerismaker" />
+                    <div>
+                        <strong>Lunch</strong>
+                        <br><small class="meal-total">0 cal</small>
+                        <ul class="meal-list"></ul>
+                         <!-- food list -->
+                    </div>
+                    <button class="log-btn">+ Log</button>
+                </div>
+            </div>
+
+            <div class="food-item">
+                <div class="food-info">
+                    <img width="50" height="50" src="https://img.icons8.com/3d-fluency/94/steak.png" alt="steak" />
+                    <div>
+                        <strong>Dinner</strong>
+                        <br><small class="meal-total">0 cal</small>
+                        <ul class="meal-list"></ul>
+                        <!-- food list -->
+                    </div>
+                    <button class="log-btn">+ Log</button>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="reset-btn" onClick="resetCalories()">Reset</button>
+
+    </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
